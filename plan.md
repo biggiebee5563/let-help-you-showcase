@@ -1,0 +1,1 @@
+Plan to build a forex app. The frontend engineer should create the initial UI/UX flow. Before writing any files, the frontend engineer must run the generate_images_bulk tool.
